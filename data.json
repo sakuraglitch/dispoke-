@@ -1,0 +1,358 @@
+{
+  "users_data": {
+    "1176460358668537886": {
+      "808399722108813333": {
+        "currency": 100,
+        "trades": 0,
+        "selected_id": "1",
+        "inventory": {},
+        "stats": {
+          "caught": 3,
+          "shinies": 0,
+          "battles_won": 0,
+          "battles_lost": 0,
+          "battles_played": 0,
+          "messages": 0
+        },
+        "achievements": [],
+        "quests": {
+          "daily": {
+            "date": "2026-01-15",
+            "tasks": {
+              "catch": 5,
+              "message": 19
+            },
+            "progress": {
+              "catch": 3,
+              "message": 0
+            },
+            "reward": 98,
+            "claimed": false
+          },
+          "weekly": {
+            "week": "2026-W3",
+            "tasks": {
+              "catch": 26,
+              "message": 156
+            },
+            "progress": {
+              "catch": 3,
+              "message": 0
+            },
+            "reward": 406,
+            "claimed": false
+          }
+        }
+      }
+    },
+    "1337952325624402000": {
+      "808399722108813333": {
+        "currency": 434,
+        "trades": 0,
+        "selected_id": "4",
+        "inventory": {},
+        "stats": {
+          "caught": 5,
+          "shinies": 1,
+          "battles_won": 0,
+          "battles_lost": 0,
+          "battles_played": 0,
+          "messages": 7
+        },
+        "achievements": [
+          "shiny_1"
+        ],
+        "quests": {
+          "daily": {
+            "date": "2026-01-15",
+            "tasks": {
+              "catch": 2,
+              "message": 20
+            },
+            "progress": {
+              "catch": 2,
+              "message": 7
+            },
+            "reward": 83,
+            "claimed": false
+          },
+          "weekly": {
+            "week": "2026-W3",
+            "tasks": {
+              "catch": 24,
+              "message": 151
+            },
+            "progress": {
+              "catch": 5,
+              "message": 7
+            },
+            "reward": 470,
+            "claimed": false
+          }
+        }
+      },
+      "1335503760117596283": {
+        "currency": 1233,
+        "trades": 0,
+        "selected_id": null,
+        "inventory": {},
+        "stats": {
+          "caught": 0,
+          "shinies": 0,
+          "battles_won": 0,
+          "battles_lost": 0,
+          "battles_played": 0,
+          "messages": 0
+        },
+        "achievements": [],
+        "quests": {
+          "daily": {
+            "date": "2026-01-15",
+            "tasks": {
+              "catch": 4,
+              "message": 14
+            },
+            "progress": {
+              "catch": 0,
+              "message": 0
+            },
+            "reward": 62,
+            "claimed": false
+          },
+          "weekly": {
+            "week": "2026-W3",
+            "tasks": {
+              "catch": 24,
+              "message": 93
+            },
+            "progress": {
+              "catch": 0,
+              "message": 0
+            },
+            "reward": 344,
+            "claimed": false
+          }
+        }
+      }
+    }
+  },
+  "caught_pokemon": {
+    "1176460358668537886": {
+      "808399722108813333": [
+        {
+          "id": "1",
+          "name": "Shiinotic",
+          "ivs": {
+            "HP": 31,
+            "Attack": 14,
+            "Defense": 30,
+            "Special Attack": 12,
+            "Special Defense": 30,
+            "Speed": 15
+          },
+          "level": 35,
+          "xp": 0,
+          "shiny": false,
+          "current_hp": 151,
+          "nickname": null,
+          "favorite": false
+        },
+        {
+          "id": "2",
+          "name": "Lumineon",
+          "ivs": {
+            "HP": 22,
+            "Attack": 8,
+            "Defense": 29,
+            "Special Attack": 5,
+            "Special Defense": 31,
+            "Speed": 21
+          },
+          "level": 37,
+          "xp": 0,
+          "shiny": false,
+          "current_hp": 146,
+          "nickname": null,
+          "favorite": false
+        },
+        {
+          "id": "3",
+          "name": "Rockruff",
+          "ivs": {
+            "HP": 6,
+            "Attack": 10,
+            "Defense": 3,
+            "Special Attack": 23,
+            "Special Defense": 11,
+            "Speed": 28
+          },
+          "level": 15,
+          "xp": 0,
+          "shiny": false,
+          "current_hp": 86,
+          "nickname": null,
+          "favorite": false
+        }
+      ]
+    },
+    "1337952325624402000": {
+      "808399722108813333": [
+        {
+          "id": "4",
+          "name": "Landorus Therian",
+          "ivs": {
+            "HP": 7,
+            "Attack": 3,
+            "Defense": 7,
+            "Special Attack": 26,
+            "Special Defense": 10,
+            "Speed": 9
+          },
+          "level": 82,
+          "xp": 76,
+          "shiny": false,
+          "current_hp": 221,
+          "nickname": null,
+          "favorite": false
+        },
+        {
+          "id": "6",
+          "name": "Scizor",
+          "ivs": {
+            "HP": 25,
+            "Attack": 10,
+            "Defense": 5,
+            "Special Attack": 0,
+            "Special Defense": 4,
+            "Speed": 24
+          },
+          "level": 99,
+          "xp": 33,
+          "shiny": false,
+          "current_hp": 273,
+          "nickname": null,
+          "favorite": false
+        },
+        {
+          "id": "7",
+          "name": "Venusaur Mega",
+          "ivs": {
+            "HP": 5,
+            "Attack": 26,
+            "Defense": 20,
+            "Special Attack": 31,
+            "Special Defense": 23,
+            "Speed": 18
+          },
+          "level": 96,
+          "xp": 0,
+          "shiny": false,
+          "current_hp": 247,
+          "nickname": null,
+          "favorite": false
+        },
+        {
+          "id": "8",
+          "name": "Grotle",
+          "ivs": {
+            "HP": 23,
+            "Attack": 11,
+            "Defense": 28,
+            "Special Attack": 4,
+            "Special Defense": 28,
+            "Speed": 18
+          },
+          "level": 100,
+          "xp": 0,
+          "shiny": false,
+          "current_hp": 273,
+          "nickname": null,
+          "favorite": false
+        }
+      ],
+      "1335503760117596283": []
+    }
+  },
+  "spawn_channels": {
+    "1176460358668537886": [
+      1286442418643927081,
+      1460673176471076865
+    ],
+    "1337952325624402000": [
+      1337952325624402003,
+      1461125518790365359
+    ]
+  },
+  "market_listings": {
+    "1176460358668537886": {},
+    "1337952325624402000": {
+      "1": {
+        "seller": 808399722108813333,
+        "pokemon": {
+          "id": "5",
+          "name": "Poochyena",
+          "ivs": {
+            "HP": 2,
+            "Attack": 8,
+            "Defense": 5,
+            "Special Attack": 28,
+            "Special Defense": 4,
+            "Speed": 5
+          },
+          "level": 71,
+          "xp": 0,
+          "shiny": true,
+          "current_hp": 194,
+          "nickname": "markettest",
+          "favorite": false
+        },
+        "price": 1
+      }
+    }
+  },
+  "trade_requests": {
+    "1176460358668537886": {},
+    "1337952325624402000": {}
+  },
+  "auctions": {
+    "1176460358668537886": {},
+    "1337952325624402000": {}
+  },
+  "next_pokemon_id": 9,
+  "next_listing_id": 2,
+  "next_auction_id": 1,
+  "spawn_interval_minutes": 1,
+  "activity_threshold": 15,
+  "activity_cooldown_minutes": 5,
+  "spawn_window_start": 0,
+  "spawn_window_end": 24,
+  "max_concurrent_spawns": 3,
+  "shiny_odds": 8192,
+  "enable_limited_spawns": true,
+  "daily_min": 50,
+  "daily_max": 150,
+  "train_cost": 25,
+  "heal_cost": 50,
+  "train_xp_min": 30,
+  "train_xp_max": 60,
+  "starting_balance": 100,
+  "catch_level_min": 1,
+  "catch_level_max": 100,
+  "iv_min": 0,
+  "iv_max": 31,
+  "xp_multiplier": 1.0,
+  "enable_evolution": true,
+  "listing_tax_percent": 0,
+  "min_auction_bid": 10,
+  "auction_duration_hours": 24,
+  "max_listings_per_user": 20,
+  "max_auctions_per_user": 10,
+  "max_spawn_channels_per_guild": 5,
+  "auto_add_spawn_on_join": true,
+  "enable_battles": true,
+  "battle_reward": 25,
+  "enable_quests": true,
+  "event_name": "",
+  "event_description": "",
+  "event_xp_multiplier": 1.0
+}
